@@ -13,6 +13,10 @@
 </p>
 <!-- GIGABYTE GROVE REPOSITORY BADGES END -->
 
+[![Join the Gigabyte Grove Discord](https://img.shields.io/badge/Discord-Join%20Our%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/6Nvbc5cjtj)
+
+**Join the Gigabyte Grove community.** Join our [official Discord community](https://discord.gg/6Nvbc5cjtj) to get faster help, connect with other users and developers, suggest features, test upcoming releases, and contribute to the development and continued support of this project.
+
 Welcome to **Gigabyte Grove's GOES Processor for Linux**! This repository contains a collection of scripts and tools for receiving, decoding, and processing NOAA GOES satellite data. These scripts are designed for hobbyists, amateur radio enthusiasts, and weather monitoring projects.
 
 **Repository URL:** [https://github.com/Gigabyte-Grove/goes-processor-linux](https://github.com/Gigabyte-Grove/goes-processor-linux)
@@ -56,9 +60,3 @@ cd goes-processor-linux
 ## Support Gigabyte Grove
 
 If this project is useful to you, you can support ongoing Gigabyte Grove development with an optional [PayPal donation](https://paypal.me/gigabytegrove). Donations are appreciated but never required to use this repository.
-
-## Join the Gigabyte Grove Community
-
-[![Join the Gigabyte Grove Discord](https://img.shields.io/badge/Discord-Join%20Our%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/6Nvbc5cjtj)
-
-Join our [official Discord community](https://discord.gg/6Nvbc5cjtj) to get faster help, connect with other users and developers, suggest features, test upcoming releases, and contribute to the development and continued support of this project.
